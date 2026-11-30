@@ -309,6 +309,13 @@
   <h1>cCc 276 SK7 Academy</h1>
   <p class="subtitle">Clan Dashboard</p>
 
+  <!-- The academy is a test clan: the chest dashboard is switched off (DASHBOARD_HIDDEN below).
+       The chest data stays in the database; set DASHBOARD_HIDDEN to false to show it again. -->
+  <div class="period-info" id="dashboardHiddenNote">
+    <span class="period-name">The chest dashboard is not used for this clan.</span>
+  </div>
+
+  <div id="dashboardData" style="display:none">
   <!-- Period Selector -->
   <div class="period-selector">
     <button class="active" onclick="selectPeriod('active', this)">Active Period</button>
@@ -352,6 +359,7 @@
   </div>
   <div class="loading" id="loadingDiv"><div class="spinner"></div><br>Loading data...</div>
   <div class="player-list" id="playerList" style="display:none"></div>
+  </div>
 </div>
 
 <!-- Chest Points Reference Modal -->
@@ -383,6 +391,8 @@
   let currentSplits = {};
   let troopCategoriesByPlayer = {};
   const expandedTypes = new Set();
+  // The academy is a test clan: no chest data on the dashboard (the notice above shows instead).
+  const DASHBOARD_HIDDEN = true;
 
   // ===========================
   // INITIALIZATION
@@ -546,6 +556,7 @@
   // DASHBOARD LOADING
   // ===========================
   async function loadDashboard() {
+    if (DASHBOARD_HIDDEN) return;
     try {
       document.getElementById('loadingDiv').style.display = 'block';
       document.getElementById('playerList').style.display = 'none';
