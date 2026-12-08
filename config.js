@@ -1,4 +1,4 @@
-// cCc 276 SK7 Academy — the live site, on its own database Worker.
+// cCc Main SK7 — the live site, on its own database Worker.
 // The database Worker: https://sk7academy-db.ccc-hq.com
 //   - every read and change of the pages is answered by the database
 //     (there is no Google Sheet / Apps Script for this clan).
@@ -158,7 +158,7 @@ window.GAS_WEB_APP_URL = window.CLOUDFLARE_WORKER_URL;
 		var badge = document.createElement('div');
 		badge.id = 'staging-site-badge';
 		badge.textContent = 'MASTERS STAGING — test copy';
-		badge.title = 'Test copy of the cCc 276 SK7 Academy site on the database Worker. Changes are disabled here; use the live site.';
+		badge.title = 'Test copy of the cCc Main SK7 site on the database Worker. Changes are disabled here; use the live site.';
 		badge.style.cssText = [
 			'position:fixed', 'left:8px', 'bottom:8px', 'z-index:2147483647',
 			'background:#c62828', 'color:#fff', 'font:700 12px/1.2 Arial,sans-serif',
@@ -215,7 +215,7 @@ window.GAS_WEB_APP_URL = window.CLOUDFLARE_WORKER_URL;
 // The clan is found by this site's Worker (above); "names" are the clan's names in the PC's
 // orchestrator.json, only used until the PC reports which database each clan uploads to.
 // { off: true } hides it.
-window.CHESTTRACKER_STATUS = { names: ["cCc 276 SK7 Academy", "cCc SK7 Academy"] };
+window.CHESTTRACKER_STATUS = { names: ["cCc Main SK7", "cCc 276 SK7 Academy", "cCc SK7 Academy"] };
 (function loadChestTrackerStatus() {
 	if (window.CHESTTRACKER_STATUS && window.CHESTTRACKER_STATUS.off) return;
 	var s = document.createElement('script');

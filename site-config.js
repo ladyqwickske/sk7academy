@@ -1,10 +1,10 @@
 /**
- * cCc 276 SK7 Academy Site Configuration
+ * cCc Main SK7 Site Configuration
  */
 
 const SITE_CONFIG = {
   // Clan Identity
-  clanName: 'cCc 276 SK7 Academy',
+  clanName: 'cCc Main SK7',
   clanAbbr: 'sk7a',
 
   // Branding: "Subtle Earthy Tones" (Frosted Mint, Ash Grey, Powder Blue, Lilac Ash, Taupe Grey), dark

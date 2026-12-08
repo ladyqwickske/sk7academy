@@ -1,5 +1,5 @@
 /**
- * Portal role gating (cCc 276 SK7 Academy).
+ * Portal role gating (cCc Main SK7).
  *
  * admin  - e-mail listed in ALLOWED_MANAGEMENT_EMAILS, sees management pages
  * member - e-mail linked to one or more active Members rows, sees public pages and My Profile

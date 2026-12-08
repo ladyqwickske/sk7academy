@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>cCc 276 SK7 Academy - Admin</title>
+  <title>cCc Main SK7 - Admin</title>
   <link rel="icon" type="image/png" href="logo.png">
   <script src="perf-debug.js"></script>
   <script src="config.js"></script>
@@ -231,7 +231,7 @@
 </div>
 
 <div class="container" id="mainContent">
-  <img src="admin.png" alt="cCc 276 SK7 Academy" class="site-logo">
+  <img src="admin.png" alt="cCc Main SK7" class="site-logo">
   <h1>Admin</h1>
   <p class="subtitle">Chest data, rules, former members and access</p>
 
@@ -537,7 +537,7 @@
 
     <div id="transfersTab" class="tab-panel">
       <h3 style="margin:0 0 10px;color:var(--primary-soft)">🔁 Member Transfers</h3>
-      <p style="font-size:0.85em;color:var(--text-muted);margin:0 0 12px;">Players who move between cCc 276 SK7 Academy and cCc 276 SK7: ask the other clan for their profile (memberships, troop and hero levels, chest points, events, warnings), or move them here, and answer the other clan's requests. Nothing is shared or moved until a superior of that clan approves.</p>
+      <p style="font-size:0.85em;color:var(--text-muted);margin:0 0 12px;">Players who move between cCc Main SK7 and cCc 276 SK7: ask the other clan for their profile (memberships, troop and hero levels, chest points, events, warnings), or move them here, and answer the other clan's requests. Nothing is shared or moved until a superior of that clan approves.</p>
       <div id="transfersPanel"></div>
     </div>
 
@@ -644,7 +644,7 @@
     if (window.LinkFormer) {
       window.LinkFormer.init({ container: 'linkFormerPanel', currentMembers: () => membersData.map(m => m.name), onDone: refresh });
     }
-    // Member Transfers: only between cCc 276 SK7 and cCc 276 SK7 Academy (the Workers' TRANSFER_CLANS)
+    // Member Transfers: only between cCc 276 SK7 and cCc Main SK7 (the Workers' TRANSFER_CLANS)
     if (window.MemberTransfers && document.getElementById('transfersTabBtn')) {
       window.MemberTransfers.init({ container: 'transfersPanel', badge: 'transfersTabBtn', onLevelsCopied: refresh });
       if (isLoggedIn) setTimeout(() => window.MemberTransfers.check(), 1500); // waiting requests from other clans → count on the tab
